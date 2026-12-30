@@ -1,6 +1,6 @@
 # Roversa firmware
 
-## Current version: 3.2.1 (released 2026-11-30)
+## Current version: 3.3.0 (released 2026-12-30)
 
 **Download: [roversa-latest.hex](https://github.com/Roversa-Robotics/roversa2/raw/main/programming/roversa-latest.hex)**
 (or from the Firmware page: https://www.roversa.com/classroom/tune/firmware/)
@@ -14,7 +14,7 @@ https://www.roversa.com/classroom/tune/firmware/
 | File | What it is |
 |------|------------|
 | `roversa-latest.hex` | Always the current release. This link never changes. |
-| `20261130-roversa-3.2.1.hex` | The same file, named with its release date and version. |
+| `20261230-roversa-3.3.0.hex` | The same file, named with its release date and version. |
 | `Older/` | Every release, including this one and its `-diag` build. |
 
 Files are named `YYYYMMDD-roversa-x.y.z.hex` (release date, then firmware
